@@ -1,0 +1,12 @@
+
+target/
+.idea/
+.vscode/
+*.iml
+
+
+.env
+*.class
+
+src/main/resources/application.properties
+src/main/resources/application-local.properties
